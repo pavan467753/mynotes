@@ -4,4 +4,5 @@ My Notes - Version 2
 - Understand commits
 - Learn about branches
 This is version 2 update
+git commit -m "Version 3 update"
 
