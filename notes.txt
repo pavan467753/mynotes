@@ -6,3 +6,5 @@ My Notes - Version 2
 This is version 2 update
 git commit -m "Version 3 update"
 
+- Learning how branches work
+- Will merge this back to master
