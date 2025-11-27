@@ -1,0 +1,5 @@
+My Notes - Version 2
+--------------------
+- Learn Git basics
+- Understand commits
+- Learn about branches
